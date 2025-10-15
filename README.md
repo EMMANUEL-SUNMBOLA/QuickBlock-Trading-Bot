@@ -37,4 +37,5 @@ It connects to the Solana **Devnet**, uses per-user wallets, and can execute buy
         MAGICBLOCK_API=https://devnet-router.magicblock.app/
     ```
 
-
+- A Demo
+!["DEMO"](/images/caveswapdemo.webm "buyingn with the bot")
