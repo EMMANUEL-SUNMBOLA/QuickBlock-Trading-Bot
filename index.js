@@ -1,4 +1,4 @@
-// index.js
+
 import TelegramBot from "node-telegram-bot-api";
 import dotenv from "dotenv";
 import { createWallet, getWallet } from "./services/wallet.js";
